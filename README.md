@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @ruttabl
 - 👀 I’m interested in GAMING EPICLY
-- 🌱 I’m currently learning HOW TO CLICK HEADS AT AN INSANE RATE
+- 🌱 I’m currently learning HOW TO CLIMB RANKINGS
 - 💞️ I’m looking to collaborate on GETTING DUBS
 - 📫 How to reach me YOU CAN'T I'M ALL THE WAY UP
 
