@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @ruttabl
-- 👀 I’m interested in GAMING EPICLY
-- 🌱 I’m currently learning HOW TO CLIMB RANKINGS
-- 💞️ I’m looking to collaborate on GETTING DUBS
-- 📫 How to reach me YOU CAN'T I'M ALL THE WAY UP
+- 👀 I’m interested in gaming
+- 🌱 I’m currently learning how to make ram think
+- 💞️ I’m looking to collaborate on saving the world
+- 📫 How to reach me smoke signals or a messenger bird of sorts
 
 <!---
 ruttabl/ruttabl is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
